@@ -1,8 +1,10 @@
 # Social Distancing Occupancy Counter
 
-## Wait, it’s a What?
+Occupancy is a free-to-use, multi-endpoint counter to keep track of how many people you have in your store, restaurant, spaceship, etc…
 
-***
+No matter how many entries/exits you have
+
+## Wait, it’s a What?
 
 As quarantine restrictions are starting to loosen up around the world, health officials are emphasizing the need to keep [social distancing practices](https://www.cdc.gov/coronavirus/2019-ncov/prevent-getting-sick/social-distancing.html) in place.
 
